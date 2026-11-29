@@ -1184,8 +1184,8 @@ projects:
     category: academic
     license: MIT
 
-  - name: YaphetLee2002/BITBusGrab
-    github_id: YaphetLee2002/BITBusGrab
+  - name: LingRuo-BIT/BITBusGrab
+    github_id: LingRuo-BIT/BITBusGrab
     category: cal
     license: MIT
 
