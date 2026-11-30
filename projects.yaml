@@ -1063,7 +1063,7 @@ projects:
     github_id: YuhangHere/BIT-AutoLogin-UserScript
     category: edu-cn
 
-  - name: BitBusGrab
+  - name: YaphetLee2002/BitBusGrab
     github_id: YaphetLee2002/BitBusGrab
     category: cal
     license: MIT
@@ -1184,10 +1184,9 @@ projects:
     category: academic
     license: MIT
 
-  - name: YaphetLee2002/BITBusGrab
-    github_id: YaphetLee2002/BITBusGrab
+  - name: LingRuo-BIT/BITBusGrab
+    github_id: LingRuo-BIT/BITBusGrab
     category: cal
-    license: MIT
 
   - name: 物理实验计算平台
     github_id: lamaper/lamaper.github.io
