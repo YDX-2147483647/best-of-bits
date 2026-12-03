@@ -1290,3 +1290,7 @@ projects:
   - name: FxxkXSZC
     github_id: hacri/FxxkXSZC
     category: misc
+
+  - name: BitNet
+    github_id: KJH-x/bitnet
+    category: srun
