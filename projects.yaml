@@ -1256,9 +1256,10 @@ projects:
     github_id: 1whoarei1/lexue-attention-for-astrbot
     category: academic
 
-  - name: zy-eclass-evolved
-    # 仓库曾用地址 dongdigua/zy-eclass-evolved 有相同 git 历史，但并未重定向至新地址
-    github_id: bitoolkit/zy-eclass-evolved
+  - name: zy-evolved
+    # 仓库最初地址 dongdigua/zy-eclass-evolved 有相同 git 历史，但并未重定向至新地址
+    # 后来还用过 bitoolkit/zy-eclass-evolved，且会重定向至新地址
+    github_id: bitoolkit/zy-evolved
     # 待此仓库补上许可证或添加更多脚本后，可以按脚本拆分成多个项目
     category: academic
 
