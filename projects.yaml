@@ -1295,3 +1295,7 @@ projects:
   - name: BitNet
     github_id: KJH-x/bitnet
     category: srun
+
+  - name: BIT-研究生-自动化-线代和线控课程整理
+    github_id: cheng416/BIT-Grad-Automation-Linear-Algebra-and-Systems
+    category: learning
