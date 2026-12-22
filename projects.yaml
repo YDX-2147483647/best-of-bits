@@ -1299,3 +1299,7 @@ projects:
   - name: BIT-研究生-自动化-线代和线控课程整理
     github_id: cheng416/BIT-Grad-Automation-Linear-Algebra-and-Systems
     category: learning
+
+  - name: BIT-研究生-电力电子系统建模及仿真
+    github_id: cheng416/BIT-Grad-Power-Electronics-Modeling-and-Simulation
+    category: learning
