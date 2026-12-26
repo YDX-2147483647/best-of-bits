@@ -2,29 +2,27 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://learn.ruc.edu.kg/apps">Yanhekt-AutoSlides</a></b>  - 🥇19 ·  ⭐ 150 · 📈 · <code><a href="https://tldrlegal.com/license/apache-license-2-0-apache-2-0">Apache-2</a></code><br>北京理工大学延河课堂客户端，从屏幕录制中自动提取幻灯片，索引全校课程信息，下载录播课程，AI智能过滤，自动裁剪；内网模式优化，16倍速流畅播放，校园网内下载速率快至110MB/s; 支持mac/win/linux.
-- <b><a href="https://bit101.cn">BIT101</a></b>  - 🥇11 ·  ⭐ 170 · 📈 · <code><a href="https://tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0">❗️&nbsp;AGPL-3.0</a></code> · <code>🕸️Web</code><br>百丽宫攻略、课程评价及资料、课表、查成绩。.
-- <b><a href="https://github.com/GGBondHere/BITBadminton">BITBadminton</a></b>  - 🥇8 ·  ⭐ 3 · 🐣 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>北京理工大学羽毛球场地预约工具，支持多场地错峰检查、订单确认、钉钉及 Windows 弹窗通知，提供 Windows、Linux、macOS 跨平台可执行文件。.
-- <b><a href="https://bit101.cn">BIT101-GO</a></b>  - 🥈7 ·  ⭐ 22 · 📈 · <code><a href="https://tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0">❗️&nbsp;AGPL-3.0</a></code> · <code>💨Go</code><br>针对北京理工大学搞的怪东西后面的东西.
+- <b><a href="https://yanhekt.org/apps">Yanhekt-AutoSlides</a></b>  - 🥇20 ·  ⭐ 160 · 📈 · <code><a href="https://tldrlegal.com/license/apache-license-2-0-apache-2-0">Apache-2</a></code><br>北京理工大学延河课堂客户端，索引全校课程信息，支持过往学期课程播放和下载；从屏幕录制中自动提取幻灯片，AI智能过滤，自动裁剪；内网模式优化，16倍速流畅播放，校园网内下载速率快至120MB/s.
+- <b><a href="https://github.com/BITNP/BIT_yanhe_download">BIT_yanhe_download</a></b>  - 🥇10 ·  ⭐ 180 · 📈 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code> · <code>🐍Python</code><br>北京理工大学延河课堂回放下载器.
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://bithesis.bitnp.net">BIThesis</a></b>  - 🥇20 ·  ⭐ 1.2K · 📉 · <code><a href="https://tldrlegal.com/search?query=LPPL-1.3c">❗️&nbsp;LPPL-1.3c</a></code> · <code>📜LaTeX</code><br>📖 北京理工大学非官方 LaTeX 模板集合，包含本科、研究生毕业设计模板及更多。🎉 （更多文档请访问 wiki 和 release 中的手册）.
-- <b><a href="https://github.com/Mmx233/BitSrunLoginGo">BitSrunLoginGo</a></b>  - 🥇15 ·  ⭐ 580 · 📉 · <code><a href="https://tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0">❗️&nbsp;AGPL-3.0</a></code> · <code>💨Go</code><br>深澜校园网登录程序 Go 语言版，适用于Windows、Linux、路由器等。提供对 Docker、Go Module、OpenWrt 的支持.
-- <b><a href="https://nsdmlk.github.io/SmallGBM/">SmallGBM</a></b>  - 🥈11 ·  ⭐ 16 · 🐣 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>SmallGBM is a gradient boosting library designed for small datasets (n 1000). It combines robust leaf weight..
-- <b><a href="https://github.com/nsdmlk/SmallMLP">SmallMLP</a></b>  - 🥈11 ·  ⭐ 6 · 🐣 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>SmallMLP is a library for small, nonlinear datasets ( n 500 ). It replaces manual architecture search with adaptive..
-- <b><a href="http://android.bit101.cn">BIT101-Android</a></b>  - 🥈10 ·  ⭐ 63 · 📉 · <code><a href="https://tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0">❗️&nbsp;AGPL-3.0</a></code><br>针对北京理工大学搞的怪安卓.
+- <b><a href="https://nsdmlk.github.io/SmallGBM/">SmallGBM</a></b>  - 🥈7 ·  ⭐ 16 · 🐣 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>SmallGBM is a gradient boosting library designed for small datasets (n 1000). It combines robust leaf weight..
+- <b><a href="https://github.com/BIT101-dev/BIT-Login">BIT101-dev/BIT-Login</a></b>  - 🥈5 ·  ⭐ 17 · 📉 · <code>❗&nbsp;Unlicensed</code><br>北京理工大学统一身份验证登录模块.
+- <b><a href="https://github.com/Ethan-yt/BIT-WEB">BIT-WEB</a></b>  - 🥉3 ·  ⭐ 2 · 💀 · <code>❗&nbsp;Unlicensed</code> · <code>🕸️Web</code><br>北理工上网命令行脚本，支持联通移动.
+- <b><a href="https://bitbus.nslc.top/">campus-shuttle-board</a></b>  - 🥉2 ·  ⭐ 1 · 🐣 · <code>❗&nbsp;Unlicensed</code><br>A static page of realtime (estimated) info of BIT shuttle bus.
+- <b><a href="{}">BITCS-final-exam-learning-materials</a></b>  - 📉 · <code>❗&nbsp;Unlicensed</code><br>
 
 ## ➕ Added Projects
 
 _Projects that were recently added to this best-of list._
 
-- <b><a href="https://bitoolkit.cn/bitree/">BITree 理枝</a></b>  - 🥇14 ·  ⭐ 8 · 🐣 · <code><a href="https://tldrlegal.com/license/unlicense">Unlicense</a></code><br>面向热带风味冰红茶的妙妙小工具.
-- <b><a href="https://bitoolkit.cn/biternet/">BITERNET</a></b>  - 🥈8 ·  ⭐ 2 · ➕ · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>A simple login / logout desktop app for gateway (10.0.0.55) at BIT. 一个北京理工大学 10.0.0.55 校园网登录登出的简单小桌面软件.
-- <b><a href="https://bitoolkit.cn/biternet-go/">biternet-go</a></b>  - 🥈8 ·  ⭐ 1 · ➕ · <code><a href="https://tldrlegal.com/license/unlicense">Unlicense</a></code><br>使用 Go 和 MyGo 编写的北京理工大学校园网客户端.
-- <b><a href="https://bitoolkit.cn/yanhekit/">yanhekit - 延河课堂工具包</a></b>  - 🥈7 ·  ⭐ 25 · 🐣 · <code><a href="https://tldrlegal.com/license/gnu-affero-general-public-license-v3-agpl-3-0">❗️&nbsp;AGPL-3.0</a></code><br>AI 驱动的智能学习助手：录播、字幕、PPT、作业、笔记和复习.
-- <b><a href="https://github.com/Fangwenky/yanhekt-downloader">延河课堂 · 课程与录播管理</a></b>  - 🥈6 · 🐣 · <code>❗&nbsp;Unlicensed</code><br>北京理工大学新版延河课堂录播下载工具：统一认证、课程回放列表与批量下载.
-- <b><a href="https://github.com/hacri/FxxkXSZC">FxxkXSZC</a></b>  - 🥈3 ·  ⭐ 3 · 💀 · <code>❗&nbsp;Unlicensed</code><br>干翻形势政策.
+- <b><a href="https://github.com/KJH-x/bitnet">BitNet</a></b>  - 🥈8 · 🐣 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>A lightweight Rust client for Beijing Institute of Technology’s campus network, with automatic sign-in, reconnection,..
+- <b><a href="https://github.com/LingRuo-BIT/BITBusGrab">LingRuo-BIT/BITBusGrab</a></b>  - 🥈4 ·  ⭐ 20 · ➕ · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>一个功能强大的北京理工大学班车自动抢票系统，支持座位优先级、多种通知方式和智能抢票策略。.
+- <b><a href="https://github.com/YaphetLee2002/BitBusGrab">YaphetLee2002/BitBusGrab</a></b>  - 🥈4 ·  ⭐ 4 · 💀 · <code><a href="https://tldrlegal.com/license/mit-license">MIT</a></code><br>适用于bit学生的的抢票工具.
+- <b><a href="https://github.com/cheng416/BIT-Grad-Automation-Linear-Algebra-and-Systems">BIT-研究生-自动化-线代和线控课程整理</a></b>  - 🥉3 · ➕ · <code>❗&nbsp;Unlicensed</code><br>BIT-研究生-自动化-线代和线控课程整理 北京理工大学自动化学院研究生课程资料。按学年查找《自动控制中的线性代数》和《线性系统理论》的往年试题与参考解答。线代另附往年作业，线控另附分章讲义.
+- <b><a href="https://bitoolkit.cn/zy-eclass-evolved/">zy-evolved</a></b>  - 🥉2 · 🐣 · <code>❗&nbsp;Unlicensed</code><br>新乐学/延河的反人类 UI 的轻量修复.
+- <b><a href="https://github.com/cheng416/BIT-Grad-Power-Electronics-Modeling-and-Simulation">BIT-研究生-电力电子系统建模及仿真</a></b>  - 🥉1 · ➕ · <code>❗&nbsp;Unlicensed</code><br>北京理工大学研究生课程《电力电子系统建模及仿真》资料，含参考教材、课件、PSIM 仿真模型、MATLAB 脚本和作业题。.
 
